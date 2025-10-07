@@ -7,7 +7,7 @@ function App() {
     name: 'Kevin',
     age: 18,
     location: 'Rwanda',
-    profilePicture: 'https://i.pravatar.cc/150?img=3',
+    profilePicture: 'https://i.pravatar.cc/150?img=5',
   });
 
   return (
