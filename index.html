@@ -4,10 +4,55 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vite + React</title>
+    <title>Kenia Profile</title>
+    <style>
+      body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #fa89fe, #66a6ff);
+        font-family: 'Poppins', sans-serif;
+      }
+
+      .card {
+        background: white;
+        padding: 40px 30px;
+        border-radius: 20px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        width: 320px;
+      }
+
+      img {
+        width: 150px;
+        height: 150px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 4px solid #a80e5b00;
+        margin-bottom: 20px;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 2rem;
+        color: #333;
+      }
+
+      p {
+        margin: 8px 0;
+        font-size: 1.1rem;
+        color: #555;
+      }
+    </style>
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+    <div class="card">
+      <img src="./public/WhatsApp Image 2024-09-15 at 22.58.52.jpeg"/>
+      <h1>Kenia</h1>
+      <p>Age: 12</p>
+      <p>Location: Rwanda</p>
+    </div>
   </body>
 </html>
